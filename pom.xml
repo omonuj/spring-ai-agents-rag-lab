@@ -5,10 +5,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.genai.java.spring</groupId>
-    <artifactId>gen-ai-java-spring</artifactId>
+    <artifactId>spring-ai-agents-rag-lab</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>gen-ai-java-spring</name>
-    <description>Gen AI with Java and Spring Boot</description>
+    <name>spring-ai-agents-rag-lab</name>
+    <description>Spring AI agents, RAG, multimodality, and MCP</description>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
