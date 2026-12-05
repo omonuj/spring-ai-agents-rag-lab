@@ -79,7 +79,7 @@ app:
 
 spring:
   application:
-    name: gen-ai-java-spring
+    name: spring-ai-agents-rag-lab
   servlet:
     multipart:
       max-file-size: 10MB
