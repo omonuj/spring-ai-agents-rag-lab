@@ -1,4 +1,4 @@
-# Gen AI with Java & Spring Boot — Agents, RAG & Multimodality
+# Spring AI Agents & RAG Lab
 
 A hands-on, production-shaped reference application that explores the full surface of
 **[Spring AI](https://docs.spring.io/spring-ai/reference/)** on Java 25 and Spring Boot 3.5.
@@ -86,7 +86,7 @@ full observability stack.
 
 ```
                          ┌──────────────────────────────────────────────┐
-   HTTP / Postman  ───▶  │        gen-ai-java-spring  (port 8081)        │
+   HTTP / Postman  ───▶  │           Spring AI Lab  (port 8081)           │
                          │                                              │
                          │  Chat ── RAG ── Multimodality ── Agents      │
                          │    │       │          │            │         │
@@ -129,7 +129,7 @@ full observability stack.
 
 ```
 .
-├── pom.xml                          # main app (gen-ai-java-spring)
+├── pom.xml                          # main app (spring-ai-agents-rag-lab)
 ├── src/main/java/com/genai/java/spring
 │   ├── config/                      # AIProviderConfig — all ChatClient/VectorStore beans
 │   ├── chat/                        # provider controllers, memory, structured output, jailbreak demo
@@ -233,7 +233,7 @@ See [`ollama.md`](ollama.md) for how the Modelfile is layered on top of the base
 ```bash
 mvn spring-boot:run
 # or
-mvn clean package && java -jar target/gen-ai-java-spring-0.0.1-SNAPSHOT.jar
+mvn clean package && java -jar target/spring-ai-agents-rag-lab-0.0.1-SNAPSHOT.jar
 ```
 
 The app starts on **http://localhost:8081**.
